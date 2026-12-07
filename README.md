@@ -44,4 +44,4 @@ yarn android
 
 ## Author
 
-Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. Portfolio https://aqeelahmad.dev/
+Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. Portfolio https://aqeelahmad.dev/?ref=github
